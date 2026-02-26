@@ -1,3 +1,8 @@
+
+<img width="536" height="536" alt="lohj" src="https://github.com/user-attachments/assets/ae817ee4-207a-4733-a8da-aa2dfddac106" />
+
+
+
 # ACCURATE CYBER DEFENSE
 Malawian Cybersecurity Startup
 Cyber Drill Simulation Platform for People & Government Protection
